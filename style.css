@@ -158,16 +158,50 @@ body {
 .button {
   justify-self: center;
   width: min(80%, 20rem);
-  padding: 0.65rem 1.5rem;
-  background: var(--green-soft);
-  font-size: clamp(1.1rem, 1.8vw, 1.7rem);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.9rem 1.5rem;
+  border: 2px solid #2f8050;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #3d9a5c, #287747);
+  box-shadow: 0 8px 18px rgba(35, 77, 49, 0.2);
+  color: #fff;
+  font-size: clamp(1.05rem, 1.5vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
   text-align: center;
-  transition: background-color 160ms ease, transform 160ms ease;
+  text-decoration: none;
+  transition: box-shadow 180ms ease, transform 180ms ease, background 180ms ease;
 }
 
-.button:hover {
-  background: #73b77e;
-  transform: translateY(-2px);
+.button::after {
+  content: "→";
+  font-size: 1.2em;
+  transition: transform 180ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: linear-gradient(135deg, #32854e, #1f6239);
+  box-shadow: 0 12px 24px rgba(35, 77, 49, 0.28);
+  transform: translateY(-3px);
+}
+
+.button:hover::after,
+.button:focus-visible::after {
+  transform: translateX(4px);
+}
+
+.button:focus-visible {
+  outline: 3px solid #f3ffe9;
+  outline-offset: 3px;
+}
+
+.button:active {
+  box-shadow: 0 4px 10px rgba(35, 77, 49, 0.2);
+  transform: translateY(0);
 }
 
 .guides {
