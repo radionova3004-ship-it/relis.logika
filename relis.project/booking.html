@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Забронюйте подорож на Говерлу з DREAM TRAVEL.">
+    <title>Бронювання подорожі · Говерла — DREAM TRAVEL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>DREAM TRAVEL</h1>
+    </header>
+
+    <nav class="nav">
+     <img src="dream-travel-logo.svg" alt="DREAM TRAVEL" class="nav-logo">
+     <a href="index.html">Головна</a>
+     <a href="card_1.html">Карпати: стежка до хмар </a>
+     <a href="card_2.html">Полонина Боржава</a>
+     <a href="card_3.html">Стежками Львова</a>
+     <a href="booking.html">Бронювання</a>
+    </nav>
+
+    <main class="booking-page">
+        <p class="booking-breadcrumbs">
+            <a href="index.html#routes">Маршрут подорожей</a>
+            <span aria-hidden="true">/</span>
+            <a href="card_1.html">Карпати: стежка до хмар</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Бронювання</span>
+        </p>
+
+        <h1 class="booking-title">БРОНЮВАННЯ</h1>
+        <p class="booking-intro">Оберіть дату подорожі та залиште контактні дані.</p>
+
+        <div class="booking-layout">
+            <form class="booking-form">
+                <fieldset class="booking-step">
+                    <legend><span>01</span> Дата подорожі</legend>
+                    <div class="booking-dates">
+                        <label class="booking-date-option">
+                            <input type="radio" name="departure" value="14–15 червня" checked required>
+                            <span class="booking-date-copy">
+                                <strong>14–15 червня</strong>
+                                <small>Обрано</small>
+                            </span>
+                        </label>
+                        <label class="booking-date-option">
+                            <input type="radio" name="departure" value="28–29 червня" required>
+                            <span class="booking-date-copy">
+                                <strong>28–29 червня</strong>
+                                <small>Обрати дату</small>
+                            </span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="booking-step">
+                    <legend><span>02</span> Учасники</legend>
+                    <div class="participant-stepper">
+                        <button type="button" data-participant-step="-1" aria-label="Зменшити кількість учасників">−</button>
+                        <input id="participant-count" name="participants" type="number" min="1" max="10" value="1" aria-label="Кількість учасників">
+                        <button type="button" data-participant-step="1" aria-label="Збільшити кількість учасників">+</button>
+                    </div>
+                </fieldset>
+
+                <fieldset class="booking-step contact-step">
+                    <legend><span>03</span> Контактні дані</legend>
+
+                    <label for="full-name">Ім’я та прізвище <span>*</span></label>
+                    <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Ваше ім’я та прізвище" required>
+
+                    <label for="phone">Номер телефону <span>*</span></label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+380 __ ___ __ __" required>
+
+                    <label for="email">Електронна пошта <span>*</span></label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+
+                    <label for="comment">Коментар до заявки</label>
+                    <textarea id="comment" name="comment" rows="3" placeholder="Ваші запитання або побажання"></textarea>
+                </fieldset>
+
+                <button class="booking-submit tracking-in-expand" type="submit">Надіслати заявку</button>
+                <p class="booking-required-note">* Обов’язкові поля</p>
+            </form>
+
+            <aside class="booking-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Ваша подорож</h2>
+                <img class="booking-summary-photo" src="Rectangle 2.png" alt="Водоспад серед карпатського лісу">
+                <h3>Гора Говерла</h3>
+
+                <dl class="booking-summary-facts">
+                    <div>
+                        <dt>Дата</dt>
+                        <dd id="summary-date">14–15 червня</dd>
+                    </div>
+                    <div>
+                        <dt>Учасники</dt>
+                        <dd><span id="summary-participants">1</span> людина</dd>
+                    </div>
+                    <div>
+                        <dt>Тривалість</dt>
+                        <dd>2 дні / 1 ніч</dd>
+                    </div>
+                    <div>
+                        <dt>Складність</dt>
+                        <dd>середня · дистанція: 14 км</dd>
+                    </div>
+                    <div>
+                        <dt>Гід</dt>
+                        <dd>Олександр Мельник</dd>
+                    </div>
+                </dl>
+
+                <p class="booking-price">Від 4 900 ₴ за людину</p>
+                <h3 class="booking-includes-title">У вартість входить</h3>
+                <p class="booking-includes">Трансфер · супровід гіда · проживання · сніданки · аптечка групи</p>
+                <a class="booking-back-link" href="card_1.html">Повернутися до маршруту</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <h3>Адреса</h3>
+        <h3>Номер телефону</h3>
+        <p>місто Київ вул. Незалежності 34</p>
+        <p>місто Львів вул. Богдана Хмельницького 14</p>
+        <p>місто Харків вул. Сумська 60</p>
+        <img src="dream-travel-logo.svg" alt="DREAM TRAVEL" class="logo">
+        <div class="socials">
+            <h3>Соцмережі</h3>
+            <div class="socials-icons">
+                <img src="instagram.svg" alt="Instagram" class="networks">
+                <img src="telegram.svg" alt="Telegram" class="networks">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

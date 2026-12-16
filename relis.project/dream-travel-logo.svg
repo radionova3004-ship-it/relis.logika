@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" fill="none">
+  <circle cx="78" cy="80" r="67" fill="#A5DA91"/>
+  <circle cx="78" cy="80" r="54" fill="#5B7416" stroke="#E5F5D9" stroke-width="3"/>
+  <circle cx="101" cy="47" r="9" fill="#F4D77B"/>
+  <path d="M34 108 66 63l15 20 13-16 30 41H34Z" fill="#E5F5D9"/>
+  <path d="m64 67 7 10 9-3-14-7Z" fill="#A5DA91"/>
+  <path d="m94 70 7 10 9-3-14-7Z" fill="#A5DA91"/>
+  <path d="M38 112h80" stroke="#A5DA91" stroke-width="4" stroke-linecap="round"/>
+  <text x="166" y="76" fill="#F7F8F1" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="2">DREAM</text>
+  <text x="168" y="119" fill="#A5DA91" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="6">TRAVEL</text>
+  <path d="M169 132h221" stroke="#A5DA91" stroke-opacity=".55" stroke-width="2"/>
+</svg>
